@@ -1,0 +1,22 @@
+services:
+  grafana:
+    image: grafana/grafana:latest
+    container_name: grafana
+    restart: unless-stopped
+
+    ports:
+      - "3000:3000"
+
+    volumes:
+      - ./data:/var/lib/grafana
+
+    networks:
+      - monitoring
+      - proxy
+
+networks:
+  monitoring:
+    external: true
+
+  proxy:
+    external: true
