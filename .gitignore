@@ -1,0 +1,52 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Persistent data
+volumes/
+backups/
+
+# Docker service data
+**/data/
+**/letsencrypt/
+**/logs/
+**/tmp/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Log files
+*.log
+logs/
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.swp
+
+# Node
+node_modules/
+
+# Java
+target/
+
+# Go
+bin/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Docker overrides
+docker-compose.override.yml
